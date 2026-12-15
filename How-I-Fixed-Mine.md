@@ -3,7 +3,7 @@
 This walkthrough documents the real repair that led to building the Shark UR2360EE workbench. Use it to compare what a real fault looks like against a healthy Right-side reference chain.
 
 > [!NOTE]
-> The machine-readable readings from this repair are archived in [`reference/case-study-test-log.json`](https://github.com/1ichthys/Shark-ur2360ee-Debug/blob/main/reference/case-study-test-log.json) and [`reference/case-study-readings.xlsx`](https://github.com/1ichthys/Shark-ur2360ee-Debug/blob/main/reference/case-study-readings.xlsx). Your own live measurements belong in `board-model/test_log.json`.
+> The machine-readable readings from this repair are archived in [`docs/reference/case-study-test-log.json`](https://github.com/1ichthys/Shark-ur2360ee-Debug/blob/main/docs/reference/case-study-test-log.json) and [`docs/reference/case-study-readings.xlsx`](https://github.com/1ichthys/Shark-ur2360ee-Debug/blob/main/docs/reference/case-study-readings.xlsx). Your own live measurements belong in `board-model/test_log.json`.
 
 ---
 
@@ -18,7 +18,7 @@ This walkthrough documents the real repair that led to building the Shark UR2360
 
 | Left Side Connectors (`J2301`, `J2703`, `J2704`) | Working Right Side Reference (`J2701`, `J2702`) |
 |---|---|
-| ![Left connectors J2301 J2703 J2704](https://raw.githubusercontent.com/1ichthys/Shark-ur2360ee-Debug/main/reference/photos/left-connectors-j2301-j2703-j2704.jpg) | ![Right connectors J2701 J2702](https://raw.githubusercontent.com/1ichthys/Shark-ur2360ee-Debug/main/reference/photos/right-connectors-j2701-j2702.jpg) |
+| ![Left connectors J2301 J2703 J2704](https://raw.githubusercontent.com/1ichthys/Shark-ur2360ee-Debug/main/docs/reference/photos/left-connectors-j2301-j2703-j2704.jpg) | ![Right connectors J2701 J2702](https://raw.githubusercontent.com/1ichthys/Shark-ur2360ee-Debug/main/docs/reference/photos/right-connectors-j2701-j2702.jpg) |
 
 ---
 
@@ -57,7 +57,7 @@ With the battery unplugged (except live checks `T6`–`T8`), walking the `T1`–
 | **T7** | `Q2702` Tab → GND (live, pre-fix) | **`0.067 V`** | Confirmed zero chain current reaching `Q2702` Tab before repair. |
 | **T8** | Dust Cup Hall PCB (`PN 1371624`, `J2301`, live) | **`VCC ≈ 5 V`**, **`VOUT ≈ 5 V`** | Sensor electrically healthy; PCB had slipped out of alignment in its chassis pocket. |
 
-![Left Wall IR PCB PN 1371623](https://raw.githubusercontent.com/1ichthys/Shark-ur2360ee-Debug/main/reference/photos/left-wall-ir-pcb-pn1371623.jpg)
+![Left Wall IR PCB PN 1371623](https://raw.githubusercontent.com/1ichthys/Shark-ur2360ee-Debug/main/docs/reference/photos/left-wall-ir-pcb-pn1371623.jpg)
 
 ---
 
@@ -68,7 +68,7 @@ Instead of trying to rebuild or solder onto corroded underside pads, I bypassed 
 1. **Cleaned the corrosion** underneath `J2703`/`J2704` with 91%+ isopropyl alcohol and let it dry completely.
 2. **Soldered one short insulated 30 AWG jumper wire** on the top side directly from **`J2704` Pin 3** to **`J2703` Pin 8** (bypassing `TP2734`, `TP2513`, and the corroded via barrel at `TP2731`):
 
-   ![Mock diagram of the top-side 30 AWG jumper soldered between J2703 Pin 8 and J2704 Pin 3](https://raw.githubusercontent.com/1ichthys/Shark-ur2360ee-Debug/main/reference/photos/left-connectors-jumper-mock.jpg)
+   ![Mock diagram of the top-side 30 AWG jumper soldered between J2703 Pin 8 and J2704 Pin 3](https://raw.githubusercontent.com/1ichthys/Shark-ur2360ee-Debug/main/docs/reference/photos/left-connectors-jumper-mock.jpg)
 
 3. **Ran a pre-power continuity check (battery still unplugged):**
    - `J2704` Pin 3 ↔ `J2703` Pin 8: **`< 1 Ω`** (solid!)
@@ -89,7 +89,7 @@ During open-bench testing right after the IR repair, the vacuum threw a **"Check
 
 | Dust Cup Hall PCB (`PN 1371624`) | Test Pads (`VCC`, `VOUT`, `GND`) & `U1B` |
 |---|---|
-| ![Dust Cup Hall PCB label PN 1371624](https://raw.githubusercontent.com/1ichthys/Shark-ur2360ee-Debug/main/reference/photos/dust-cup-hall-pcb-label.jpg) | ![Dust Cup Hall PCB pads](https://raw.githubusercontent.com/1ichthys/Shark-ur2360ee-Debug/main/reference/photos/dust-cup-hall-pcb-pads.jpg) |
+| ![Dust Cup Hall PCB label PN 1371624](https://raw.githubusercontent.com/1ichthys/Shark-ur2360ee-Debug/main/docs/reference/photos/dust-cup-hall-pcb-label.jpg) | ![Dust Cup Hall PCB pads](https://raw.githubusercontent.com/1ichthys/Shark-ur2360ee-Debug/main/docs/reference/photos/dust-cup-hall-pcb-pads.jpg) |
 
 ---
 

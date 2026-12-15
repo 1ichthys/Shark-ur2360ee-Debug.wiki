@@ -12,5 +12,5 @@
 - [README](https://github.com/1ichthys/Shark-ur2360ee-Debug/blob/main/README.md)
 - [Hardware Manual (`T1`–`T8`)](https://github.com/1ichthys/Shark-ur2360ee-Debug/blob/main/docs/troubleshooting-guide.md)
 - [AI Agent Playbook](https://github.com/1ichthys/Shark-ur2360ee-Debug/blob/main/AGENT_GUIDE.md)
-- [Solved Case Study (JSON)](https://github.com/1ichthys/Shark-ur2360ee-Debug/blob/main/reference/case-study-test-log.json)
-- [Reference Readings (XLSX)](https://github.com/1ichthys/Shark-ur2360ee-Debug/blob/main/reference/case-study-readings.xlsx)
+- [Solved Case Study (JSON)](https://github.com/1ichthys/Shark-ur2360ee-Debug/blob/main/docs/reference/case-study-test-log.json)
+- [Reference Readings (XLSX)](https://github.com/1ichthys/Shark-ur2360ee-Debug/blob/main/docs/reference/case-study-readings.xlsx)

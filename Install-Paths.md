@@ -18,7 +18,7 @@ Choose the setup that matches what you want to use:
 
 ## Option 1 — Adom Hydrogen (Live 3D Probe Guide + 2D Workbench)
 
-![Interactive 3D guide showing both probe locations and the meter settings for a selected test](https://raw.githubusercontent.com/1ichthys/Shark-ur2360ee-Debug/main/docs/images/3D.png)
+![Interactive 3D guide showing both probe locations and the meter settings for a selected test](https://raw.githubusercontent.com/1ichthys/Shark-ur2360ee-Debug/main/docs/reference/photos/3D.jpg)
 
 ### Permissions Note
 Unlike the standalone Python server, Adom Hydrogen creates a local Linux workspace (WSL2 on Windows or Lima on macOS) and includes an optional desktop bridge (**Adom Bridge**). During setup, you may be prompted for:
@@ -113,4 +113,4 @@ You do not need Adom Hydrogen to debug with AI — the repository works with **C
 1. Open the cloned repository in your AI tool.
 2. Tell it: **"Read `AGENT_GUIDE.md` and help me troubleshoot my Shark UR2360EE."**
 3. Record your own multimeter measurements in `board-model/test_log.json` (which starts blank in a fresh clone) either through the browser UI or directly in chat.
-4. Keep `reference/case-study-test-log.json` and [How I Fixed Mine](How-I-Fixed-Mine) as a baseline to compare your readings against a verified solved fault.
+4. Keep `docs/reference/case-study-test-log.json` and [How I Fixed Mine](How-I-Fixed-Mine) as a baseline to compare your readings against a verified solved fault.

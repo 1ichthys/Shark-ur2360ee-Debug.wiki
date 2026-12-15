@@ -2,7 +2,7 @@
 
 Welcome to the wiki for the **Shark UR2360EE / Matrix / Lidar Matrix Pro** motherboard (`SNLDAREZPLM021.PCBDOC`) interactive diagnostic workbench.
 
-![2D board map with the probe plan and component readings alongside the board photo](https://raw.githubusercontent.com/1ichthys/Shark-ur2360ee-Debug/main/docs/images/2D.png)
+![2D board map with the probe plan and component readings alongside the board photo](https://raw.githubusercontent.com/1ichthys/Shark-ur2360ee-Debug/main/docs/reference/photos/2D.jpg)
 
 ## Wiki Pages
 
@@ -15,4 +15,4 @@ Welcome to the wiki for the **Shark UR2360EE / Matrix / Lidar Matrix Pro** mothe
 - [`README.md`](https://github.com/1ichthys/Shark-ur2360ee-Debug/blob/main/README.md) — Quick-start overview.
 - [`docs/troubleshooting-guide.md`](https://github.com/1ichthys/Shark-ur2360ee-Debug/blob/main/docs/troubleshooting-guide.md) — Full hardware manual: safety rules, multimeter setup, IR series-chain schematics, `T1`–`T8` probe table, and component block map.
 - [`AGENT_GUIDE.md`](https://github.com/1ichthys/Shark-ur2360ee-Debug/blob/main/AGENT_GUIDE.md) — Playbook and bench traps for AI debugging assistants.
-- [`reference/case-study-test-log.json`](https://github.com/1ichthys/Shark-ur2360ee-Debug/blob/main/reference/case-study-test-log.json) & [`reference/case-study-readings.xlsx`](https://github.com/1ichthys/Shark-ur2360ee-Debug/blob/main/reference/case-study-readings.xlsx) — Archived known-good vs. fault measurements from the solved repair.
+- [`docs/reference/case-study-test-log.json`](https://github.com/1ichthys/Shark-ur2360ee-Debug/blob/main/docs/reference/case-study-test-log.json) & [`docs/reference/case-study-readings.xlsx`](https://github.com/1ichthys/Shark-ur2360ee-Debug/blob/main/docs/reference/case-study-readings.xlsx) — Archived known-good vs. fault measurements from the solved repair.
