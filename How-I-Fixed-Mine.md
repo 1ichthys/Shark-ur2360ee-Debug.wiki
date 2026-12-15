@@ -66,15 +66,16 @@ With the battery unplugged (except live checks `T6`–`T8`), walking the `T1`–
 Instead of trying to rebuild or solder onto corroded underside pads, I bypassed the dead via cleanly on the **top side** of the board:
 
 1. **Cleaned the corrosion** underneath `J2703`/`J2704` with 91%+ isopropyl alcohol and let it dry completely.
-2. **Soldered one short insulated 30 AWG jumper wire** on the top side directly from **`J2704` Pin 3** to **`J2703` Pin 8** (bypassing `TP2734`, `TP2513`, and the corroded via barrel at `TP2731`).
+2. **Soldered one short insulated 30 AWG jumper wire** on the top side directly from **`J2704` Pin 3** to **`J2703` Pin 8** (bypassing `TP2734`, `TP2513`, and the corroded via barrel at `TP2731`):
+
+   ![Mock diagram of the top-side 30 AWG jumper soldered between J2703 Pin 8 and J2704 Pin 3](https://raw.githubusercontent.com/1ichthys/Shark-ur2360ee-Debug/main/reference/photos/left-connectors-jumper-mock.jpg)
+
 3. **Ran a pre-power continuity check (battery still unplugged):**
    - `J2704` Pin 3 ↔ `J2703` Pin 8: **`< 1 Ω`** (solid!)
    - Jumper ↔ every adjacent pin & `GND`: **`OL`** (no shorts or solder bridges).
 4. **Reconnected the battery and powered on:**
    - Checked with a smartphone camera — **all 6 IR cliff & wall emitters immediately lit up brightly!**
    - The false cliff error disappeared completely.
-
-![Mock diagram of the top-side 30 AWG jumper soldered between J2703 Pin 8 and J2704 Pin 3](https://raw.githubusercontent.com/1ichthys/Shark-ur2360ee-Debug/main/reference/photos/left-connectors-jumper-mock.jpg)
 
 ---
 
