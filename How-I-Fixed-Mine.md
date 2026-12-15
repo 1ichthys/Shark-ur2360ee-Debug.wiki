@@ -74,6 +74,8 @@ Instead of trying to rebuild or solder onto corroded underside pads, I bypassed 
    - Checked with a smartphone camera — **all 6 IR cliff & wall emitters immediately lit up brightly!**
    - The false cliff error disappeared completely.
 
+![Mock diagram of the top-side 30 AWG jumper soldered between J2703 Pin 8 and J2704 Pin 3](https://raw.githubusercontent.com/1ichthys/Shark-ur2360ee-Debug/main/reference/photos/left-connectors-jumper-mock.jpg)
+
 ---
 
 ## 5. Fix #2 — Catching a "Check Dust Bin" Error Before Reassembly
